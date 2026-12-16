@@ -12,10 +12,10 @@ Anggota Kelompok:
 3. Tegar Bima Samudra (240712789)
 
 Link Dataset:
-https://github.com/angelinaaty/Projek-UAS-DL_A_ABA/tree/main/dataset
+https://github.com/angelinaaty/Projek-UAS-PM_A_ABA/tree/main/dataset
 
 Link GitHub:
-https://github.com/angelinaaty/Projek-UAS-DL_A_ABA
+https://github.com/angelinaaty/Projek-UAS-PM_A_ABA
 
 Link Streamlit:
-[Diisi setelah deployment berhasil]
+https://rag-mendeley-aba.streamlit.app/
