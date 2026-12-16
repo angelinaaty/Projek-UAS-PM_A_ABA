@@ -1,0 +1,74 @@
+[
+  {
+    "id": "DOC01",
+    "title": "Library",
+    "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+    "source_type": "Ringkasan panduan resmi",
+    "checked_date": "2026-12-16",
+    "html_notes": "<article><p>Pada Mendeley Reference Manager, All References membuka seluruh pustaka pribadi. Tabel pustaka menampilkan referensi dalam koleksi atau grup yang sedang dipilih. Untuk melihat metadata, pilih satu referensi dan periksa Info panel. Add new digunakan untuk memasukkan referensi baru.</p><p>Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.</p></article>"
+  },
+  {
+    "id": "DOC02",
+    "title": "Import",
+    "url": "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html",
+    "source_type": "Ringkasan panduan resmi",
+    "checked_date": "2026-12-16",
+    "html_notes": "<article><p>Untuk memindahkan pustaka dari aplikasi lain, ekspor referensi dalam format BibTeX, EndNote XML atau RIS. Di Reference Manager, buka Add new, pilih Import library, lalu pilih berkas ekspor tersebut.</p><p>PDF dari komputer dapat dimasukkan dengan menyeret satu atau beberapa PDF ke jendela Reference Manager. Metadata PDF diekstraksi otomatis. Alternatifnya, buka Add new dan pilih File(s) from computer. Jika tidak mempunyai PDF, gunakan Add entry manually, tentukan jenis dokumen dan isi metadata. DOI dapat membantu mencari detail referensi.</p></article>"
+  },
+  {
+    "id": "DOC03",
+    "title": "Search and collections",
+    "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+    "source_type": "Ringkasan panduan resmi",
+    "checked_date": "2026-12-16",
+    "html_notes": "<article><p>Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites, beri tanda bintang pada referensi.</p><p>Untuk membuat koleksi, pilih New Collection pada panel navigasi kiri. Seret referensi ke koleksi yang diinginkan. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus. Pada panel tindakan, Add to mengelompokkan referensi dan Mark as dapat menandai Favorites. Pencarian lanjutan desktop mendukung field title, author, year dan abstract.</p></article>"
+  },
+  {
+    "id": "DOC04",
+    "title": "Mendeley Cite",
+    "url": "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html",
+    "source_type": "Ringkasan panduan resmi",
+    "checked_date": "2026-12-16",
+    "html_notes": "<article><p>Mendeley Cite adalah add-in Microsoft Word untuk mencari dan memasukkan referensi, membuat daftar pustaka serta mengganti gaya sitasi tanpa meninggalkan dokumen. Panel Cite berada di samping dokumen Word.</p><p>Setelah masuk akun, pustaka diambil dari cloud. Reference Manager tidak harus terbuka atau terpasang ketika menggunakan Cite. Add-in ini mendukung Word versi 2016 ke atas, Word Online dan aplikasi Word untuk iPad. Pengguna dapat memasukkan satu atau beberapa referensi sekaligus.</p></article>"
+  },
+  {
+    "id": "DOC05",
+    "title": "Insert citation",
+    "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+    "source_type": "Ringkasan panduan resmi",
+    "checked_date": "2026-12-16",
+    "html_notes": "<article><p>Untuk memasukkan sitasi pada Microsoft Word, letakkan kursor di lokasi yang ingin diberi sitasi. Buka panel Mendeley Cite dan masuk ke tab References. Centang referensi yang akan digunakan, kemudian pilih Insert citation.</p><p>Jika satu sitasi memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih Insert citation. Format sitasi akan diperbarui otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager.</p></article>"
+  },
+  {
+    "id": "DOC06",
+    "title": "Bibliography",
+    "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+    "source_type": "Ringkasan panduan resmi",
+    "checked_date": "2026-12-16",
+    "html_notes": "<article><p>Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi.</p><p>Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.</p></article>"
+  },
+  {
+    "id": "DOC07",
+    "title": "Citation style",
+    "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+    "source_type": "Ringkasan panduan resmi",
+    "checked_date": "2026-12-16",
+    "html_notes": "<article><p>Gaya awal ketika pertama menggunakan Mendeley Cite adalah APA. Untuk mengganti gaya, buka Citation Settings, pilih Change citation style, pilih gaya yang diinginkan lalu Update citation style. Jika gaya seperti IEEE belum tampil, gunakan Search for another style, cari gaya tersebut dan terapkan. Daftar pustaka ikut diformat ulang.</p><p>Untuk gaya khusus, buka Add custom style dari daftar gaya, masukkan URL gaya dan pilih Update citation style. Untuk mengubah bahasa, buka Change language, pilih bahasa dan terapkan dengan Update citation language. Beberapa gaya mempunyai bahasa tetap sehingga tidak dapat diubah.</p></article>"
+  },
+  {
+    "id": "DOC08",
+    "title": "Collections in Cite",
+    "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+    "source_type": "Ringkasan panduan resmi",
+    "checked_date": "2026-12-16",
+    "html_notes": "<article><p>Di Mendeley Cite, buka tab References dan klik kotak pilihan di atas kolom pencarian untuk melihat koleksi serta grup dari pustaka. All References biasanya terpilih saat Cite dibuka. Pilih koleksi atau grup yang diinginkan.</p><p>Gunakan panah di kiri atas untuk kembali ke daftar referensi. Nama koleksi aktif tampil di kotak pilihan. Referensi dalam koleksi tersebut ditampilkan di bawah pencarian dan dapat digunakan untuk sitasi di Word.</p></article>"
+  },
+  {
+    "id": "DOC09",
+    "title": "Watched folders",
+    "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+    "source_type": "Ringkasan panduan resmi",
+    "checked_date": "2026-12-16",
+    "html_notes": "<article><p>Watched Folders tersedia pada Mendeley Reference Manager desktop, bukan versi web. Fitur ini membantu memasukkan PDF dari folder lokal tanpa mengimpor setiap berkas secara manual.</p><p>Buka ikon akun, pilih Preferences, masuk ke bagian Watched Folder dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan PDF ke folder tersebut. Berkas akan tersedia di pustaka setelah sinkronisasi berikutnya.</p></article>"
+  }
+]

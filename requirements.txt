@@ -1,0 +1,7 @@
+sentence-transformers>=3,<6
+faiss-cpu>=1.8
+h5py
+openai>=1.50
+streamlit
+pandas
+matplotlib

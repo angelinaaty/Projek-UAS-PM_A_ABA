@@ -1,0 +1,191 @@
+[
+  {
+    "question": "Di mana melihat seluruh referensi?",
+    "reference_answer": "All References",
+    "relevant_documents": [
+      "DOC01"
+    ]
+  },
+  {
+    "question": "Di mana melihat metadata?",
+    "reference_answer": "Info panel",
+    "relevant_documents": [
+      "DOC01"
+    ]
+  },
+  {
+    "question": "Bagaimana sinkronisasi perubahan pustaka?",
+    "reference_answer": "Otomatis ke cloud",
+    "relevant_documents": [
+      "DOC01"
+    ]
+  },
+  {
+    "question": "Format apa yang didukung untuk impor pustaka?",
+    "reference_answer": "BibTeX, EndNote XML, RIS",
+    "relevant_documents": [
+      "DOC02"
+    ]
+  },
+  {
+    "question": "Bagaimana memasukkan PDF dari komputer?",
+    "reference_answer": "Add new lalu File(s) from computer, atau drag and drop",
+    "relevant_documents": [
+      "DOC02"
+    ]
+  },
+  {
+    "question": "Apakah metadata PDF diekstraksi otomatis?",
+    "reference_answer": "Ya",
+    "relevant_documents": [
+      "DOC02"
+    ]
+  },
+  {
+    "question": "Bagaimana membuat koleksi baru?",
+    "reference_answer": "New Collection",
+    "relevant_documents": [
+      "DOC03"
+    ]
+  },
+  {
+    "question": "Apakah menghapus koleksi menghapus referensi?",
+    "reference_answer": "Tidak",
+    "relevant_documents": [
+      "DOC03"
+    ]
+  },
+  {
+    "question": "Berapa hari cakupan Recently Added?",
+    "reference_answer": "30 hari",
+    "relevant_documents": [
+      "DOC03"
+    ]
+  },
+  {
+    "question": "Bagaimana mencari seluruh pustaka?",
+    "reference_answer": "Pilih All References",
+    "relevant_documents": [
+      "DOC03"
+    ]
+  },
+  {
+    "question": "Bagaimana menambahkan referensi ke Favorites?",
+    "reference_answer": "Beri bintang",
+    "relevant_documents": [
+      "DOC03"
+    ]
+  },
+  {
+    "question": "Apa fungsi Mendeley Cite?",
+    "reference_answer": "Menyisipkan sitasi, daftar pustaka dan mengganti gaya",
+    "relevant_documents": [
+      "DOC04"
+    ]
+  },
+  {
+    "question": "Apakah Reference Manager harus terbuka saat memakai Cite?",
+    "reference_answer": "Tidak",
+    "relevant_documents": [
+      "DOC04"
+    ]
+  },
+  {
+    "question": "Versi Word desktop minimum yang didukung?",
+    "reference_answer": "Word 2016",
+    "relevant_documents": [
+      "DOC04"
+    ]
+  },
+  {
+    "question": "Bagaimana memasukkan sitasi?",
+    "reference_answer": "Letakkan kursor, centang referensi pada References, pilih Insert citation",
+    "relevant_documents": [
+      "DOC05"
+    ]
+  },
+  {
+    "question": "Bagaimana memasukkan beberapa referensi sekaligus?",
+    "reference_answer": "Centang beberapa referensi lalu Insert citation",
+    "relevant_documents": [
+      "DOC05"
+    ]
+  },
+  {
+    "question": "Bagaimana membuat daftar pustaka?",
+    "reference_answer": "Letakkan kursor, buka More, pilih Insert Bibliography",
+    "relevant_documents": [
+      "DOC06"
+    ]
+  },
+  {
+    "question": "Gaya apa yang digunakan daftar pustaka?",
+    "reference_answer": "Gaya sitasi yang dipilih",
+    "relevant_documents": [
+      "DOC06"
+    ]
+  },
+  {
+    "question": "Bagaimana mengganti gaya menjadi IEEE?",
+    "reference_answer": "Citation Settings, Change citation style, pilih atau cari IEEE, Update citation style",
+    "relevant_documents": [
+      "DOC07"
+    ]
+  },
+  {
+    "question": "Apa gaya awal Mendeley Cite?",
+    "reference_answer": "APA",
+    "relevant_documents": [
+      "DOC07"
+    ]
+  },
+  {
+    "question": "Bagaimana mencari gaya yang belum tersedia?",
+    "reference_answer": "Search for another style",
+    "relevant_documents": [
+      "DOC07"
+    ]
+  },
+  {
+    "question": "Bagaimana mengubah bahasa sitasi?",
+    "reference_answer": "Change language",
+    "relevant_documents": [
+      "DOC07"
+    ]
+  },
+  {
+    "question": "Bagaimana menambahkan gaya khusus?",
+    "reference_answer": "Add custom style dengan URL",
+    "relevant_documents": [
+      "DOC07"
+    ]
+  },
+  {
+    "question": "Bagaimana membuka koleksi di Mendeley Cite?",
+    "reference_answer": "Kotak pilihan di atas pencarian pada References",
+    "relevant_documents": [
+      "DOC08"
+    ]
+  },
+  {
+    "question": "Apa koleksi awal yang biasanya tampil?",
+    "reference_answer": "All References",
+    "relevant_documents": [
+      "DOC08"
+    ]
+  },
+  {
+    "question": "Di mana mengatur Watched Folders?",
+    "reference_answer": "Ikon akun, Preferences, Choose folder to watch",
+    "relevant_documents": [
+      "DOC09"
+    ]
+  },
+  {
+    "question": "Apakah Watched Folders tersedia pada versi web?",
+    "reference_answer": "Tidak, hanya desktop",
+    "relevant_documents": [
+      "DOC09"
+    ]
+  }
+]

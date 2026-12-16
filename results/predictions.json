@@ -1,0 +1,1701 @@
+[
+  {
+    "question": "Di mana melihat seluruh referensi?",
+    "reference_answer": "All References",
+    "relevant_documents": [
+      "DOC01"
+    ],
+    "model_response": "Untuk melihat seluruh referensi pribadi pada Mendeley Reference Manager, Anda dapat memilih menu **All References** [DOC01].",
+    "retrieved_context": [
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.5655263662338257
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pada Mendeley Reference Manager, All References membuka seluruh pustaka pribadi. Tabel pustaka menampilkan referensi dalam koleksi atau grup yang sedang dipilih. Untuk melihat metadata, pilih satu referensi dan periksa Info panel. Add new digunakan untuk memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung",
+        "chunk_id": "DOC01-0",
+        "similarity": 0.530112624168396
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "sehingga referensi tetap ada di All References ketika koleksi dihapus. Pada panel tindakan, Add to mengelompokkan referensi dan Mark as dapat menandai Favorites. Pencarian lanjutan desktop mendukung field title, author, year dan abstract.",
+        "chunk_id": "DOC03-70",
+        "similarity": 0.486743688583374
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih Insert citation. Format sitasi akan diperbarui otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager.",
+        "chunk_id": "DOC05-35",
+        "similarity": 0.48046115040779114
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.4749777019023895
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html"
+    ]
+  },
+  {
+    "question": "Di mana melihat metadata?",
+    "reference_answer": "Info panel",
+    "relevant_documents": [
+      "DOC01"
+    ],
+    "model_response": "Untuk melihat metadata, pilih satu referensi dan periksa Info panel [DOC01].",
+    "retrieved_context": [
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.5224181413650513
+      },
+      {
+        "id": "DOC08",
+        "title": "Collections in Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "panah di kiri atas untuk kembali ke daftar referensi. Nama koleksi aktif tampil di kotak pilihan. Referensi dalam koleksi tersebut ditampilkan di bawah pencarian dan dapat digunakan untuk sitasi di Word.",
+        "chunk_id": "DOC08-35",
+        "similarity": 0.45250388979911804
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pada Mendeley Reference Manager, All References membuka seluruh pustaka pribadi. Tabel pustaka menampilkan referensi dalam koleksi atau grup yang sedang dipilih. Untuk melihat metadata, pilih satu referensi dan periksa Info panel. Add new digunakan untuk memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung",
+        "chunk_id": "DOC01-0",
+        "similarity": 0.44926393032073975
+      },
+      {
+        "id": "DOC02",
+        "title": "Import",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "menyeret satu atau beberapa PDF ke jendela Reference Manager. Metadata PDF diekstraksi otomatis. Alternatifnya, buka Add new dan pilih File(s) from computer. Jika tidak mempunyai PDF, gunakan Add entry manually, tentukan jenis dokumen dan isi metadata. DOI dapat membantu mencari detail referensi.",
+        "chunk_id": "DOC02-35",
+        "similarity": 0.4462338089942932
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "sehingga referensi tetap ada di All References ketika koleksi dihapus. Pada panel tindakan, Add to mengelompokkan referensi dan Mark as dapat menandai Favorites. Pencarian lanjutan desktop mendukung field title, author, year dan abstract.",
+        "chunk_id": "DOC03-70",
+        "similarity": 0.40567103028297424
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html"
+    ]
+  },
+  {
+    "question": "Bagaimana sinkronisasi perubahan pustaka?",
+    "reference_answer": "Otomatis ke cloud",
+    "relevant_documents": [
+      "DOC01"
+    ],
+    "model_response": "Berdasarkan konteks, perubahan pustaka disinkronkan secara otomatis ke cloud sehingga dapat diakses dari perangkat lain [DOC01].",
+    "retrieved_context": [
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.",
+        "chunk_id": "DOC01-35",
+        "similarity": 0.3415529429912567
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.3278632164001465
+      },
+      {
+        "id": "DOC09",
+        "title": "Watched folders",
+        "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan PDF ke folder tersebut. Berkas akan tersedia di pustaka setelah sinkronisasi berikutnya.",
+        "chunk_id": "DOC09-35",
+        "similarity": 0.2636130750179291
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Change language, pilih bahasa dan terapkan dengan Update citation language. Beberapa gaya mempunyai bahasa tetap sehingga tidak dapat diubah.",
+        "chunk_id": "DOC07-70",
+        "similarity": 0.17288050055503845
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.13190585374832153
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html"
+    ]
+  },
+  {
+    "question": "Format apa yang didukung untuk impor pustaka?",
+    "reference_answer": "BibTeX, EndNote XML, RIS",
+    "relevant_documents": [
+      "DOC02"
+    ],
+    "model_response": "Format yang didukung untuk impor pustaka adalah BibTeX, EndNote XML, atau RIS [DOC02].",
+    "retrieved_context": [
+      {
+        "id": "DOC02",
+        "title": "Import",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memindahkan pustaka dari aplikasi lain, ekspor referensi dalam format BibTeX, EndNote XML atau RIS. Di Reference Manager, buka Add new, pilih Import library, lalu pilih berkas ekspor tersebut. PDF dari komputer dapat dimasukkan dengan menyeret satu atau beberapa PDF ke jendela Reference Manager. Metadata",
+        "chunk_id": "DOC02-0",
+        "similarity": 0.36275458335876465
+      },
+      {
+        "id": "DOC02",
+        "title": "Import",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "menyeret satu atau beberapa PDF ke jendela Reference Manager. Metadata PDF diekstraksi otomatis. Alternatifnya, buka Add new dan pilih File(s) from computer. Jika tidak mempunyai PDF, gunakan Add entry manually, tentukan jenis dokumen dan isi metadata. DOI dapat membantu mencari detail referensi.",
+        "chunk_id": "DOC02-35",
+        "similarity": 0.3321080207824707
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.28551581501960754
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Change language, pilih bahasa dan terapkan dengan Update citation language. Beberapa gaya mempunyai bahasa tetap sehingga tidak dapat diubah.",
+        "chunk_id": "DOC07-70",
+        "similarity": 0.2484256774187088
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "for another style, cari gaya tersebut dan terapkan. Daftar pustaka ikut diformat ulang. Untuk gaya khusus, buka Add custom style dari daftar gaya, masukkan URL gaya dan pilih Update citation style. Untuk mengubah bahasa, buka Change language, pilih bahasa dan terapkan dengan Update citation language.",
+        "chunk_id": "DOC07-35",
+        "similarity": 0.2054862529039383
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html"
+    ]
+  },
+  {
+    "question": "Bagaimana memasukkan PDF dari komputer?",
+    "reference_answer": "Add new lalu File(s) from computer, atau drag and drop",
+    "relevant_documents": [
+      "DOC02"
+    ],
+    "model_response": "Berdasarkan konteks, Anda dapat memasukkan PDF dari komputer dengan cara:\n\n1. Menyeret satu atau beberapa PDF ke jendela Reference Manager [DOC02].\n2. Alternatifnya, buka **Add new** dan pilih **File(s) from computer** [DOC02].\n\n*(Sumber: DOC02)*",
+    "retrieved_context": [
+      {
+        "id": "DOC02",
+        "title": "Import",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "menyeret satu atau beberapa PDF ke jendela Reference Manager. Metadata PDF diekstraksi otomatis. Alternatifnya, buka Add new dan pilih File(s) from computer. Jika tidak mempunyai PDF, gunakan Add entry manually, tentukan jenis dokumen dan isi metadata. DOI dapat membantu mencari detail referensi.",
+        "chunk_id": "DOC02-35",
+        "similarity": 0.6874407529830933
+      },
+      {
+        "id": "DOC02",
+        "title": "Import",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memindahkan pustaka dari aplikasi lain, ekspor referensi dalam format BibTeX, EndNote XML atau RIS. Di Reference Manager, buka Add new, pilih Import library, lalu pilih berkas ekspor tersebut. PDF dari komputer dapat dimasukkan dengan menyeret satu atau beberapa PDF ke jendela Reference Manager. Metadata",
+        "chunk_id": "DOC02-0",
+        "similarity": 0.4841696321964264
+      },
+      {
+        "id": "DOC09",
+        "title": "Watched folders",
+        "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan PDF ke folder tersebut. Berkas akan tersedia di pustaka setelah sinkronisasi berikutnya.",
+        "chunk_id": "DOC09-35",
+        "similarity": 0.39638274908065796
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.",
+        "chunk_id": "DOC01-35",
+        "similarity": 0.3207678198814392
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memasukkan sitasi pada Microsoft Word, letakkan kursor di lokasi yang ingin diberi sitasi. Buka panel Mendeley Cite dan masuk ke tab References. Centang referensi yang akan digunakan, kemudian pilih Insert citation. Jika satu sitasi memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih",
+        "chunk_id": "DOC05-0",
+        "similarity": 0.3079245984554291
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html"
+    ]
+  },
+  {
+    "question": "Apakah metadata PDF diekstraksi otomatis?",
+    "reference_answer": "Ya",
+    "relevant_documents": [
+      "DOC02"
+    ],
+    "model_response": "Ya, metadata PDF diekstraksi otomatis [DOC02].",
+    "retrieved_context": [
+      {
+        "id": "DOC02",
+        "title": "Import",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "menyeret satu atau beberapa PDF ke jendela Reference Manager. Metadata PDF diekstraksi otomatis. Alternatifnya, buka Add new dan pilih File(s) from computer. Jika tidak mempunyai PDF, gunakan Add entry manually, tentukan jenis dokumen dan isi metadata. DOI dapat membantu mencari detail referensi.",
+        "chunk_id": "DOC02-35",
+        "similarity": 0.7562001943588257
+      },
+      {
+        "id": "DOC02",
+        "title": "Import",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memindahkan pustaka dari aplikasi lain, ekspor referensi dalam format BibTeX, EndNote XML atau RIS. Di Reference Manager, buka Add new, pilih Import library, lalu pilih berkas ekspor tersebut. PDF dari komputer dapat dimasukkan dengan menyeret satu atau beberapa PDF ke jendela Reference Manager. Metadata",
+        "chunk_id": "DOC02-0",
+        "similarity": 0.5178573131561279
+      },
+      {
+        "id": "DOC09",
+        "title": "Watched folders",
+        "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan PDF ke folder tersebut. Berkas akan tersedia di pustaka setelah sinkronisasi berikutnya.",
+        "chunk_id": "DOC09-35",
+        "similarity": 0.4720364809036255
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.4656624495983124
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.",
+        "chunk_id": "DOC01-35",
+        "similarity": 0.4263783395290375
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html"
+    ]
+  },
+  {
+    "question": "Bagaimana membuat koleksi baru?",
+    "reference_answer": "New Collection",
+    "relevant_documents": [
+      "DOC03"
+    ],
+    "model_response": "Untuk membuat koleksi baru, pilih New Collection pada panel navigasi kiri [DOC03].",
+    "retrieved_context": [
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites, beri tanda bintang pada referensi. Untuk membuat koleksi, pilih New Collection pada panel navigasi kiri. Seret referensi ke koleksi yang diinginkan. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus.",
+        "chunk_id": "DOC03-35",
+        "similarity": 0.5241177082061768
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.4720008373260498
+      },
+      {
+        "id": "DOC08",
+        "title": "Collections in Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "panah di kiri atas untuk kembali ke daftar referensi. Nama koleksi aktif tampil di kotak pilihan. Referensi dalam koleksi tersebut ditampilkan di bawah pencarian dan dapat digunakan untuk sitasi di Word.",
+        "chunk_id": "DOC08-35",
+        "similarity": 0.419840931892395
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.40415260195732117
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pada Mendeley Reference Manager, All References membuka seluruh pustaka pribadi. Tabel pustaka menampilkan referensi dalam koleksi atau grup yang sedang dipilih. Untuk melihat metadata, pilih satu referensi dan periksa Info panel. Add new digunakan untuk memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung",
+        "chunk_id": "DOC01-0",
+        "similarity": 0.3757290840148926
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html"
+    ]
+  },
+  {
+    "question": "Apakah menghapus koleksi menghapus referensi?",
+    "reference_answer": "Tidak",
+    "relevant_documents": [
+      "DOC03"
+    ],
+    "model_response": "Tidak, menghapus koleksi tidak menghapus referensi karena koleksi berfungsi sebagai label, sehingga referensi akan tetap ada di All References [DOC03].",
+    "retrieved_context": [
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites, beri tanda bintang pada referensi. Untuk membuat koleksi, pilih New Collection pada panel navigasi kiri. Seret referensi ke koleksi yang diinginkan. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus.",
+        "chunk_id": "DOC03-35",
+        "similarity": 0.6019250750541687
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.584901750087738
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "sehingga referensi tetap ada di All References ketika koleksi dihapus. Pada panel tindakan, Add to mengelompokkan referensi dan Mark as dapat menandai Favorites. Pencarian lanjutan desktop mendukung field title, author, year dan abstract.",
+        "chunk_id": "DOC03-70",
+        "similarity": 0.5539984107017517
+      },
+      {
+        "id": "DOC08",
+        "title": "Collections in Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "panah di kiri atas untuk kembali ke daftar referensi. Nama koleksi aktif tampil di kotak pilihan. Referensi dalam koleksi tersebut ditampilkan di bawah pencarian dan dapat digunakan untuk sitasi di Word.",
+        "chunk_id": "DOC08-35",
+        "similarity": 0.5527199506759644
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih Insert citation. Format sitasi akan diperbarui otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager.",
+        "chunk_id": "DOC05-35",
+        "similarity": 0.4640364646911621
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html"
+    ]
+  },
+  {
+    "question": "Berapa hari cakupan Recently Added?",
+    "reference_answer": "30 hari",
+    "relevant_documents": [
+      "DOC03"
+    ],
+    "model_response": "Berdasarkan konteks, cakupan untuk Recently Added adalah 30 hari terakhir. [DOC03]",
+    "retrieved_context": [
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites, beri tanda bintang pada referensi. Untuk membuat koleksi, pilih New Collection pada panel navigasi kiri. Seret referensi ke koleksi yang diinginkan. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus.",
+        "chunk_id": "DOC03-35",
+        "similarity": 0.28768104314804077
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.22680407762527466
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.20008884370326996
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.13143283128738403
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.",
+        "chunk_id": "DOC01-35",
+        "similarity": 0.09379588067531586
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html"
+    ]
+  },
+  {
+    "question": "Bagaimana mencari seluruh pustaka?",
+    "reference_answer": "Pilih All References",
+    "relevant_documents": [
+      "DOC03"
+    ],
+    "model_response": "Untuk mencari seluruh pustaka, pilih menu **All References** sebelum melakukan pencarian. [DOC03]",
+    "retrieved_context": [
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.14615242183208466
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites, beri tanda bintang pada referensi. Untuk membuat koleksi, pilih New Collection pada panel navigasi kiri. Seret referensi ke koleksi yang diinginkan. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus.",
+        "chunk_id": "DOC03-35",
+        "similarity": 0.09690544009208679
+      },
+      {
+        "id": "DOC09",
+        "title": "Watched folders",
+        "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan PDF ke folder tersebut. Berkas akan tersedia di pustaka setelah sinkronisasi berikutnya.",
+        "chunk_id": "DOC09-35",
+        "similarity": 0.09506791085004807
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.08751657605171204
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.",
+        "chunk_id": "DOC01-35",
+        "similarity": 0.05200342461466789
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html"
+    ]
+  },
+  {
+    "question": "Bagaimana menambahkan referensi ke Favorites?",
+    "reference_answer": "Beri bintang",
+    "relevant_documents": [
+      "DOC03"
+    ],
+    "model_response": "Untuk menambahkan referensi ke Favorites, berikan tanda bintang pada referensi tersebut [DOC03].\n\nID Dokumen: [DOC03]",
+    "retrieved_context": [
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "sehingga referensi tetap ada di All References ketika koleksi dihapus. Pada panel tindakan, Add to mengelompokkan referensi dan Mark as dapat menandai Favorites. Pencarian lanjutan desktop mendukung field title, author, year dan abstract.",
+        "chunk_id": "DOC03-70",
+        "similarity": 0.47786611318588257
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites, beri tanda bintang pada referensi. Untuk membuat koleksi, pilih New Collection pada panel navigasi kiri. Seret referensi ke koleksi yang diinginkan. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus.",
+        "chunk_id": "DOC03-35",
+        "similarity": 0.4272575378417969
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memasukkan sitasi pada Microsoft Word, letakkan kursor di lokasi yang ingin diberi sitasi. Buka panel Mendeley Cite dan masuk ke tab References. Centang referensi yang akan digunakan, kemudian pilih Insert citation. Jika satu sitasi memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih",
+        "chunk_id": "DOC05-0",
+        "similarity": 0.42282843589782715
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.37835603952407837
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "for another style, cari gaya tersebut dan terapkan. Daftar pustaka ikut diformat ulang. Untuk gaya khusus, buka Add custom style dari daftar gaya, masukkan URL gaya dan pilih Update citation style. Untuk mengubah bahasa, buka Change language, pilih bahasa dan terapkan dengan Update citation language.",
+        "chunk_id": "DOC07-35",
+        "similarity": 0.3700634241104126
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html"
+    ]
+  },
+  {
+    "question": "Apa fungsi Mendeley Cite?",
+    "reference_answer": "Menyisipkan sitasi, daftar pustaka dan mengganti gaya",
+    "relevant_documents": [
+      "DOC04"
+    ],
+    "model_response": "Berdasarkan konteks, fungsi Mendeley Cite adalah untuk mencari dan memasukkan referensi, membuat daftar pustaka, serta mengganti gaya sitasi tanpa meninggalkan dokumen [DOC04].",
+    "retrieved_context": [
+      {
+        "id": "DOC04",
+        "title": "Mendeley Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Mendeley Cite adalah add-in Microsoft Word untuk mencari dan memasukkan referensi, membuat daftar pustaka serta mengganti gaya sitasi tanpa meninggalkan dokumen. Panel Cite berada di samping dokumen Word. Setelah masuk akun, pustaka diambil dari cloud. Reference Manager tidak harus terbuka atau terpasang ketika menggunakan Cite.",
+        "chunk_id": "DOC04-0",
+        "similarity": 0.6215466856956482
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.5824356079101562
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih Insert citation. Format sitasi akan diperbarui otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager.",
+        "chunk_id": "DOC05-35",
+        "similarity": 0.552422821521759
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Gaya awal ketika pertama menggunakan Mendeley Cite adalah APA. Untuk mengganti gaya, buka Citation Settings, pilih Change citation style, pilih gaya yang diinginkan lalu Update citation style. Jika gaya seperti IEEE belum tampil, gunakan Search for another style, cari gaya tersebut dan terapkan. Daftar pustaka",
+        "chunk_id": "DOC07-0",
+        "similarity": 0.5255929231643677
+      },
+      {
+        "id": "DOC08",
+        "title": "Collections in Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Di Mendeley Cite, buka tab References dan klik kotak pilihan di atas kolom pencarian untuk melihat koleksi serta grup dari pustaka. All References biasanya terpilih saat Cite dibuka. Pilih koleksi atau grup yang diinginkan. Gunakan panah di kiri atas untuk kembali ke daftar referensi. Nama",
+        "chunk_id": "DOC08-0",
+        "similarity": 0.5197410583496094
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html"
+    ]
+  },
+  {
+    "question": "Apakah Reference Manager harus terbuka saat memakai Cite?",
+    "reference_answer": "Tidak",
+    "relevant_documents": [
+      "DOC04"
+    ],
+    "model_response": "Tidak, Reference Manager tidak harus terbuka atau terpasang ketika menggunakan Cite [DOC04].",
+    "retrieved_context": [
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih Insert citation. Format sitasi akan diperbarui otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager.",
+        "chunk_id": "DOC05-35",
+        "similarity": 0.7646804451942444
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memasukkan sitasi pada Microsoft Word, letakkan kursor di lokasi yang ingin diberi sitasi. Buka panel Mendeley Cite dan masuk ke tab References. Centang referensi yang akan digunakan, kemudian pilih Insert citation. Jika satu sitasi memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih",
+        "chunk_id": "DOC05-0",
+        "similarity": 0.6425342559814453
+      },
+      {
+        "id": "DOC04",
+        "title": "Mendeley Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Reference Manager tidak harus terbuka atau terpasang ketika menggunakan Cite. Add-in ini mendukung Word versi 2016 ke atas, Word Online dan aplikasi Word untuk iPad. Pengguna dapat memasukkan satu atau beberapa referensi sekaligus.",
+        "chunk_id": "DOC04-35",
+        "similarity": 0.6175923943519592
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.605877697467804
+      },
+      {
+        "id": "DOC04",
+        "title": "Mendeley Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Mendeley Cite adalah add-in Microsoft Word untuk mencari dan memasukkan referensi, membuat daftar pustaka serta mengganti gaya sitasi tanpa meninggalkan dokumen. Panel Cite berada di samping dokumen Word. Setelah masuk akun, pustaka diambil dari cloud. Reference Manager tidak harus terbuka atau terpasang ketika menggunakan Cite.",
+        "chunk_id": "DOC04-0",
+        "similarity": 0.5977329015731812
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html"
+    ]
+  },
+  {
+    "question": "Versi Word desktop minimum yang didukung?",
+    "reference_answer": "Word 2016",
+    "relevant_documents": [
+      "DOC04"
+    ],
+    "model_response": "Berdasarkan konteks yang tersedia, versi Word desktop minimum yang didukung adalah Word versi 2016 ke atas [DOC04].",
+    "retrieved_context": [
+      {
+        "id": "DOC04",
+        "title": "Mendeley Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Reference Manager tidak harus terbuka atau terpasang ketika menggunakan Cite. Add-in ini mendukung Word versi 2016 ke atas, Word Online dan aplikasi Word untuk iPad. Pengguna dapat memasukkan satu atau beberapa referensi sekaligus.",
+        "chunk_id": "DOC04-35",
+        "similarity": 0.4141607880592346
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Change language, pilih bahasa dan terapkan dengan Update citation language. Beberapa gaya mempunyai bahasa tetap sehingga tidak dapat diubah.",
+        "chunk_id": "DOC07-70",
+        "similarity": 0.2951385974884033
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memasukkan sitasi pada Microsoft Word, letakkan kursor di lokasi yang ingin diberi sitasi. Buka panel Mendeley Cite dan masuk ke tab References. Centang referensi yang akan digunakan, kemudian pilih Insert citation. Jika satu sitasi memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih",
+        "chunk_id": "DOC05-0",
+        "similarity": 0.2815152406692505
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih Insert citation. Format sitasi akan diperbarui otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager.",
+        "chunk_id": "DOC05-35",
+        "similarity": 0.2447645664215088
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.",
+        "chunk_id": "DOC01-35",
+        "similarity": 0.2251080721616745
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html"
+    ]
+  },
+  {
+    "question": "Bagaimana memasukkan sitasi?",
+    "reference_answer": "Letakkan kursor, centang referensi pada References, pilih Insert citation",
+    "relevant_documents": [
+      "DOC05"
+    ],
+    "model_response": "Berdasarkan konteks yang tersedia, langkah-langkah untuk memasukkan sitasi adalah sebagai berikut:\n\n1. Letakkan kursor di lokasi pada Microsoft Word yang ingin diberi sitasi.\n2. Buka panel Mendeley Cite dan masuk ke tab *References*.\n3. Centang referensi yang akan digunakan (jika satu sitasi memerlukan beberapa referensi, centang lebih dari satu referensi).\n4. Pilih *Insert citation*.\n\nSumber: [DOC05]",
+    "retrieved_context": [
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.2984401285648346
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.23687084019184113
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memasukkan sitasi pada Microsoft Word, letakkan kursor di lokasi yang ingin diberi sitasi. Buka panel Mendeley Cite dan masuk ke tab References. Centang referensi yang akan digunakan, kemudian pilih Insert citation. Jika satu sitasi memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih",
+        "chunk_id": "DOC05-0",
+        "similarity": 0.15818892419338226
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.",
+        "chunk_id": "DOC01-35",
+        "similarity": 0.1542588174343109
+      },
+      {
+        "id": "DOC09",
+        "title": "Watched folders",
+        "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan PDF ke folder tersebut. Berkas akan tersedia di pustaka setelah sinkronisasi berikutnya.",
+        "chunk_id": "DOC09-35",
+        "similarity": 0.14626511931419373
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html"
+    ]
+  },
+  {
+    "question": "Bagaimana memasukkan beberapa referensi sekaligus?",
+    "reference_answer": "Centang beberapa referensi lalu Insert citation",
+    "relevant_documents": [
+      "DOC05"
+    ],
+    "model_response": "Untuk memasukkan beberapa referensi sekaligus (satu sitasi memerlukan beberapa referensi), langkah lengkapnya adalah:\n\n1. Centang lebih dari satu referensi pada panel Mendeley Cite (masuk ke tab References).\n2. Pilih **Insert citation**.\n\nFormat sitasi akan diperbarui secara otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager. [DOC05]",
+    "retrieved_context": [
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih Insert citation. Format sitasi akan diperbarui otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager.",
+        "chunk_id": "DOC05-35",
+        "similarity": 0.662433385848999
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.5856945514678955
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memasukkan sitasi pada Microsoft Word, letakkan kursor di lokasi yang ingin diberi sitasi. Buka panel Mendeley Cite dan masuk ke tab References. Centang referensi yang akan digunakan, kemudian pilih Insert citation. Jika satu sitasi memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih",
+        "chunk_id": "DOC05-0",
+        "similarity": 0.5803840756416321
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.4967843294143677
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "sehingga referensi tetap ada di All References ketika koleksi dihapus. Pada panel tindakan, Add to mengelompokkan referensi dan Mark as dapat menandai Favorites. Pencarian lanjutan desktop mendukung field title, author, year dan abstract.",
+        "chunk_id": "DOC03-70",
+        "similarity": 0.4964851140975952
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html"
+    ]
+  },
+  {
+    "question": "Bagaimana membuat daftar pustaka?",
+    "reference_answer": "Letakkan kursor, buka More, pilih Insert Bibliography",
+    "relevant_documents": [
+      "DOC06"
+    ],
+    "model_response": "Berdasarkan konteks, berikut adalah langkah-less lengkap untuk membuat daftar pustaka di Mendeley Cite:\n\n1. Letakkan kursor pada posisi daftar pustaka.\n2. Buka menu **More** pada panel Cite.\n3. Pilih **Insert Bibliography**.\n\n[DOC06]",
+    "retrieved_context": [
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.39063894748687744
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.37833380699157715
+      },
+      {
+        "id": "DOC08",
+        "title": "Collections in Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "panah di kiri atas untuk kembali ke daftar referensi. Nama koleksi aktif tampil di kotak pilihan. Referensi dalam koleksi tersebut ditampilkan di bawah pencarian dan dapat digunakan untuk sitasi di Word.",
+        "chunk_id": "DOC08-35",
+        "similarity": 0.25725239515304565
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.24374085664749146
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites, beri tanda bintang pada referensi. Untuk membuat koleksi, pilih New Collection pada panel navigasi kiri. Seret referensi ke koleksi yang diinginkan. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus.",
+        "chunk_id": "DOC03-35",
+        "similarity": 0.23514112830162048
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html"
+    ]
+  },
+  {
+    "question": "Gaya apa yang digunakan daftar pustaka?",
+    "reference_answer": "Gaya sitasi yang dipilih",
+    "relevant_documents": [
+      "DOC06"
+    ],
+    "model_response": "Berdasarkan konteks, tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih [DOC06].",
+    "retrieved_context": [
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.529674232006073
+      },
+      {
+        "id": "DOC08",
+        "title": "Collections in Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "panah di kiri atas untuk kembali ke daftar referensi. Nama koleksi aktif tampil di kotak pilihan. Referensi dalam koleksi tersebut ditampilkan di bawah pencarian dan dapat digunakan untuk sitasi di Word.",
+        "chunk_id": "DOC08-35",
+        "similarity": 0.37434113025665283
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.37288713455200195
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "sehingga referensi tetap ada di All References ketika koleksi dihapus. Pada panel tindakan, Add to mengelompokkan referensi dan Mark as dapat menandai Favorites. Pencarian lanjutan desktop mendukung field title, author, year dan abstract.",
+        "chunk_id": "DOC03-70",
+        "similarity": 0.3074086308479309
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.3036928176879883
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html"
+    ]
+  },
+  {
+    "question": "Bagaimana mengganti gaya menjadi IEEE?",
+    "reference_answer": "Citation Settings, Change citation style, pilih atau cari IEEE, Update citation style",
+    "relevant_documents": [
+      "DOC07"
+    ],
+    "model_response": "Untuk mengganti gaya menjadi IEEE, ikuti langkah-langkah lengkap berikut:\n\n1. Buka **Citation Settings**.\n2. Pilih **Change citation style**.\n3. Jika gaya seperti IEEE belum tampil, gunakan **Search for another style**.\n4. Cari gaya tersebut dan terapkan.\n\nSumber: [DOC07]",
+    "retrieved_context": [
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Gaya awal ketika pertama menggunakan Mendeley Cite adalah APA. Untuk mengganti gaya, buka Citation Settings, pilih Change citation style, pilih gaya yang diinginkan lalu Update citation style. Jika gaya seperti IEEE belum tampil, gunakan Search for another style, cari gaya tersebut dan terapkan. Daftar pustaka",
+        "chunk_id": "DOC07-0",
+        "similarity": 0.421313613653183
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.3576577603816986
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "for another style, cari gaya tersebut dan terapkan. Daftar pustaka ikut diformat ulang. Untuk gaya khusus, buka Add custom style dari daftar gaya, masukkan URL gaya dan pilih Update citation style. Untuk mengubah bahasa, buka Change language, pilih bahasa dan terapkan dengan Update citation language.",
+        "chunk_id": "DOC07-35",
+        "similarity": 0.3561680316925049
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Change language, pilih bahasa dan terapkan dengan Update citation language. Beberapa gaya mempunyai bahasa tetap sehingga tidak dapat diubah.",
+        "chunk_id": "DOC07-70",
+        "similarity": 0.31346219778060913
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih Insert citation. Format sitasi akan diperbarui otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager.",
+        "chunk_id": "DOC05-35",
+        "similarity": 0.2955954372882843
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html"
+    ]
+  },
+  {
+    "question": "Apa gaya awal Mendeley Cite?",
+    "reference_answer": "APA",
+    "relevant_documents": [
+      "DOC07"
+    ],
+    "model_response": "Gaya awal ketika pertama menggunakan Mendeley Cite adalah APA. [DOC07]",
+    "retrieved_context": [
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Gaya awal ketika pertama menggunakan Mendeley Cite adalah APA. Untuk mengganti gaya, buka Citation Settings, pilih Change citation style, pilih gaya yang diinginkan lalu Update citation style. Jika gaya seperti IEEE belum tampil, gunakan Search for another style, cari gaya tersebut dan terapkan. Daftar pustaka",
+        "chunk_id": "DOC07-0",
+        "similarity": 0.7194869518280029
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.6517676711082458
+      },
+      {
+        "id": "DOC04",
+        "title": "Mendeley Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Mendeley Cite adalah add-in Microsoft Word untuk mencari dan memasukkan referensi, membuat daftar pustaka serta mengganti gaya sitasi tanpa meninggalkan dokumen. Panel Cite berada di samping dokumen Word. Setelah masuk akun, pustaka diambil dari cloud. Reference Manager tidak harus terbuka atau terpasang ketika menggunakan Cite.",
+        "chunk_id": "DOC04-0",
+        "similarity": 0.6127694845199585
+      },
+      {
+        "id": "DOC08",
+        "title": "Collections in Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Di Mendeley Cite, buka tab References dan klik kotak pilihan di atas kolom pencarian untuk melihat koleksi serta grup dari pustaka. All References biasanya terpilih saat Cite dibuka. Pilih koleksi atau grup yang diinginkan. Gunakan panah di kiri atas untuk kembali ke daftar referensi. Nama",
+        "chunk_id": "DOC08-0",
+        "similarity": 0.5060822367668152
+      },
+      {
+        "id": "DOC04",
+        "title": "Mendeley Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Reference Manager tidak harus terbuka atau terpasang ketika menggunakan Cite. Add-in ini mendukung Word versi 2016 ke atas, Word Online dan aplikasi Word untuk iPad. Pengguna dapat memasukkan satu atau beberapa referensi sekaligus.",
+        "chunk_id": "DOC04-35",
+        "similarity": 0.44994214177131653
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html"
+    ]
+  },
+  {
+    "question": "Bagaimana mencari gaya yang belum tersedia?",
+    "reference_answer": "Search for another style",
+    "relevant_documents": [
+      "DOC07"
+    ],
+    "model_response": "Berdasarkan konteks, langkah-langkah untuk mencari gaya yang belum tampil atau belum tersedia adalah:\n\n1. Buka `Citation Settings`.\n2. Pilih `Change citation style`.\n3. Jika gaya seperti IEEE belum tampil, gunakan menu `Search for another style`.\n4. Cari gaya tersebut dan terapkan. Daftar pustaka akan ikut diformat ulang [DOC07].\n\nSumber: [DOC07]",
+    "retrieved_context": [
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "for another style, cari gaya tersebut dan terapkan. Daftar pustaka ikut diformat ulang. Untuk gaya khusus, buka Add custom style dari daftar gaya, masukkan URL gaya dan pilih Update citation style. Untuk mengubah bahasa, buka Change language, pilih bahasa dan terapkan dengan Update citation language.",
+        "chunk_id": "DOC07-35",
+        "similarity": 0.38003385066986084
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Gaya awal ketika pertama menggunakan Mendeley Cite adalah APA. Untuk mengganti gaya, buka Citation Settings, pilih Change citation style, pilih gaya yang diinginkan lalu Update citation style. Jika gaya seperti IEEE belum tampil, gunakan Search for another style, cari gaya tersebut dan terapkan. Daftar pustaka",
+        "chunk_id": "DOC07-0",
+        "similarity": 0.30042195320129395
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Change language, pilih bahasa dan terapkan dengan Update citation language. Beberapa gaya mempunyai bahasa tetap sehingga tidak dapat diubah.",
+        "chunk_id": "DOC07-70",
+        "similarity": 0.21249671280384064
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.20977139472961426
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites, beri tanda bintang pada referensi. Untuk membuat koleksi, pilih New Collection pada panel navigasi kiri. Seret referensi ke koleksi yang diinginkan. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus.",
+        "chunk_id": "DOC03-35",
+        "similarity": 0.207519069314003
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html"
+    ]
+  },
+  {
+    "question": "Bagaimana mengubah bahasa sitasi?",
+    "reference_answer": "Change language",
+    "relevant_documents": [
+      "DOC07"
+    ],
+    "model_response": "Untuk mengubah bahasa sitasi, ikuti langkah-langkah berikut:\n\n1. Buka **Change language**.\n2. Pilih bahasa yang diinginkan.\n3. Terapkan dengan memilih **Update citation language**.\n\n*(Catatan: Beberapa gaya mempunyai bahasa tetap sehingga tidak dapat diubah).* [DOC07]",
+    "retrieved_context": [
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Change language, pilih bahasa dan terapkan dengan Update citation language. Beberapa gaya mempunyai bahasa tetap sehingga tidak dapat diubah.",
+        "chunk_id": "DOC07-70",
+        "similarity": 0.5984127521514893
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "for another style, cari gaya tersebut dan terapkan. Daftar pustaka ikut diformat ulang. Untuk gaya khusus, buka Add custom style dari daftar gaya, masukkan URL gaya dan pilih Update citation style. Untuk mengubah bahasa, buka Change language, pilih bahasa dan terapkan dengan Update citation language.",
+        "chunk_id": "DOC07-35",
+        "similarity": 0.3874748945236206
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.22184671461582184
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Gaya awal ketika pertama menggunakan Mendeley Cite adalah APA. Untuk mengganti gaya, buka Citation Settings, pilih Change citation style, pilih gaya yang diinginkan lalu Update citation style. Jika gaya seperti IEEE belum tampil, gunakan Search for another style, cari gaya tersebut dan terapkan. Daftar pustaka",
+        "chunk_id": "DOC07-0",
+        "similarity": 0.15822459757328033
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih Insert citation. Format sitasi akan diperbarui otomatis. Langkah ini dilakukan pada dokumen Word, bukan pada tabel pustaka Reference Manager.",
+        "chunk_id": "DOC05-35",
+        "similarity": 0.14810127019882202
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html"
+    ]
+  },
+  {
+    "question": "Bagaimana menambahkan gaya khusus?",
+    "reference_answer": "Add custom style dengan URL",
+    "relevant_documents": [
+      "DOC07"
+    ],
+    "model_response": "Untuk menambahkan gaya khusus, ikuti langkah-langkah berikut:\n1. Buka *Add custom style* dari daftar gaya [DOC07].\n2. Masukkan URL gaya tersebut [DOC07].\n3. Pilih *Update citation style* [DOC07].\n\n[DOC07]",
+    "retrieved_context": [
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "for another style, cari gaya tersebut dan terapkan. Daftar pustaka ikut diformat ulang. Untuk gaya khusus, buka Add custom style dari daftar gaya, masukkan URL gaya dan pilih Update citation style. Untuk mengubah bahasa, buka Change language, pilih bahasa dan terapkan dengan Update citation language.",
+        "chunk_id": "DOC07-35",
+        "similarity": 0.4806833863258362
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.33467161655426025
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Gaya awal ketika pertama menggunakan Mendeley Cite adalah APA. Untuk mengganti gaya, buka Citation Settings, pilih Change citation style, pilih gaya yang diinginkan lalu Update citation style. Jika gaya seperti IEEE belum tampil, gunakan Search for another style, cari gaya tersebut dan terapkan. Daftar pustaka",
+        "chunk_id": "DOC07-0",
+        "similarity": 0.2500529885292053
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Change language, pilih bahasa dan terapkan dengan Update citation language. Beberapa gaya mempunyai bahasa tetap sehingga tidak dapat diubah.",
+        "chunk_id": "DOC07-70",
+        "similarity": 0.24535177648067474
+      },
+      {
+        "id": "DOC05",
+        "title": "Insert citation",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/02-inserting-a-citation.41f477db.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Untuk memasukkan sitasi pada Microsoft Word, letakkan kursor di lokasi yang ingin diberi sitasi. Buka panel Mendeley Cite dan masuk ke tab References. Centang referensi yang akan digunakan, kemudian pilih Insert citation. Jika satu sitasi memerlukan beberapa referensi, centang lebih dari satu referensi sebelum memilih",
+        "chunk_id": "DOC05-0",
+        "similarity": 0.13809184730052948
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html"
+    ]
+  },
+  {
+    "question": "Bagaimana membuka koleksi di Mendeley Cite?",
+    "reference_answer": "Kotak pilihan di atas pencarian pada References",
+    "relevant_documents": [
+      "DOC08"
+    ],
+    "model_response": "Berdasarkan konteks yang tersedia, langkah-langkah untuk membuka koleksi di Mendeley Cite adalah:\n\n1. Buka tab **References** di Mendeley Cite [DOC08].\n2. Klik kotak pilihan di atas kolom pencarian untuk melihat koleksi serta grup dari pustaka [DOC08].\n3. Pilih koleksi atau grup yang diinginkan [DOC08].",
+    "retrieved_context": [
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.7651526927947998
+      },
+      {
+        "id": "DOC08",
+        "title": "Collections in Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Di Mendeley Cite, buka tab References dan klik kotak pilihan di atas kolom pencarian untuk melihat koleksi serta grup dari pustaka. All References biasanya terpilih saat Cite dibuka. Pilih koleksi atau grup yang diinginkan. Gunakan panah di kiri atas untuk kembali ke daftar referensi. Nama",
+        "chunk_id": "DOC08-0",
+        "similarity": 0.7560752630233765
+      },
+      {
+        "id": "DOC04",
+        "title": "Mendeley Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/mendeley-cite-introduction.0d18bf79.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Mendeley Cite adalah add-in Microsoft Word untuk mencari dan memasukkan referensi, membuat daftar pustaka serta mengganti gaya sitasi tanpa meninggalkan dokumen. Panel Cite berada di samping dokumen Word. Setelah masuk akun, pustaka diambil dari cloud. Reference Manager tidak harus terbuka atau terpasang ketika menggunakan Cite.",
+        "chunk_id": "DOC04-0",
+        "similarity": 0.7357102632522583
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pada Mendeley Reference Manager, All References membuka seluruh pustaka pribadi. Tabel pustaka menampilkan referensi dalam koleksi atau grup yang sedang dipilih. Untuk melihat metadata, pilih satu referensi dan periksa Info panel. Add new digunakan untuk memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung",
+        "chunk_id": "DOC01-0",
+        "similarity": 0.7278124094009399
+      },
+      {
+        "id": "DOC07",
+        "title": "Citation style",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/05-choosing-and-changing-citation-styles.18d260a1.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Gaya awal ketika pertama menggunakan Mendeley Cite adalah APA. Untuk mengganti gaya, buka Citation Settings, pilih Change citation style, pilih gaya yang diinginkan lalu Update citation style. Jika gaya seperti IEEE belum tampil, gunakan Search for another style, cari gaya tersebut dan terapkan. Daftar pustaka",
+        "chunk_id": "DOC07-0",
+        "similarity": 0.6238237023353577
+      }
+    ],
+    "sources": [
+      "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html"
+    ]
+  },
+  {
+    "question": "Apa koleksi awal yang biasanya tampil?",
+    "reference_answer": "All References",
+    "relevant_documents": [
+      "DOC08"
+    ],
+    "model_response": "Informasi mengenai koleksi awal yang biasanya tampil tidak tersedia dalam konteks.",
+    "retrieved_context": [
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.5305249691009521
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites, beri tanda bintang pada referensi. Untuk membuat koleksi, pilih New Collection pada panel navigasi kiri. Seret referensi ke koleksi yang diinginkan. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus.",
+        "chunk_id": "DOC03-35",
+        "similarity": 0.5222043991088867
+      },
+      {
+        "id": "DOC03",
+        "title": "Search and collections",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/03-searching-and-organizing-references.f40ca0f6.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pencarian di Reference Manager mencakup judul, penulis, tahun dan sumber dalam koleksi aktif. Pilih All References sebelum mencari seluruh pustaka. Recently Added menampilkan referensi yang ditambahkan dalam 30 hari terakhir. Recently Read menampilkan PDF yang dibuka dalam 30 hari terakhir. Untuk menambahkan referensi ke Favorites,",
+        "chunk_id": "DOC03-0",
+        "similarity": 0.4903559386730194
+      },
+      {
+        "id": "DOC08",
+        "title": "Collections in Cite",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/08-browse-by-collections-and-groups.b5338722.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "panah di kiri atas untuk kembali ke daftar referensi. Nama koleksi aktif tampil di kotak pilihan. Referensi dalam koleksi tersebut ditampilkan di bawah pencarian dan dapat digunakan untuk sitasi di Word.",
+        "chunk_id": "DOC08-35",
+        "similarity": 0.4777895510196686
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Daftar pustaka di Mendeley Cite dibuat setelah satu atau beberapa sitasi dimasukkan ke Word. Letakkan kursor pada posisi daftar pustaka, buka menu More pada panel Cite, lalu pilih Insert Bibliography. Daftar pustaka memuat referensi yang telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang",
+        "chunk_id": "DOC06-0",
+        "similarity": 0.38689565658569336
+      }
+    ],
+    "sources": []
+  },
+  {
+    "question": "Di mana mengatur Watched Folders?",
+    "reference_answer": "Ikon akun, Preferences, Choose folder to watch",
+    "relevant_documents": [
+      "DOC09"
+    ],
+    "model_response": "Watched Folders diatur pada Mendeley Reference Manager desktop dengan langkah-langkah berikut:\n1. Buka ikon akun.\n2. Pilih **Preferences**.\n3. Masuk ke bagian **Watched Folder**.\n4. Pilih **Choose folder to watch**.\n\n[DOC09]",
+    "retrieved_context": [
+      {
+        "id": "DOC09",
+        "title": "Watched folders",
+        "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Watched Folders tersedia pada Mendeley Reference Manager desktop, bukan versi web. Fitur ini membantu memasukkan PDF dari folder lokal tanpa mengimpor setiap berkas secara manual. Buka ikon akun, pilih Preferences, masuk ke bagian Watched Folder dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan",
+        "chunk_id": "DOC09-0",
+        "similarity": 0.5579530000686646
+      },
+      {
+        "id": "DOC09",
+        "title": "Watched folders",
+        "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan PDF ke folder tersebut. Berkas akan tersedia di pustaka setelah sinkronisasi berikutnya.",
+        "chunk_id": "DOC09-35",
+        "similarity": 0.3007240891456604
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.21304018795490265
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.",
+        "chunk_id": "DOC01-35",
+        "similarity": 0.17257708311080933
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pada Mendeley Reference Manager, All References membuka seluruh pustaka pribadi. Tabel pustaka menampilkan referensi dalam koleksi atau grup yang sedang dipilih. Untuk melihat metadata, pilih satu referensi dan periksa Info panel. Add new digunakan untuk memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung",
+        "chunk_id": "DOC01-0",
+        "similarity": 0.15434685349464417
+      }
+    ],
+    "sources": [
+      "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/"
+    ]
+  },
+  {
+    "question": "Apakah Watched Folders tersedia pada versi web?",
+    "reference_answer": "Tidak, hanya desktop",
+    "relevant_documents": [
+      "DOC09"
+    ],
+    "model_response": "Tidak, Watched Folders tidak tersedia pada versi web, melainkan pada Mendeley Reference Manager desktop [DOC09].",
+    "retrieved_context": [
+      {
+        "id": "DOC09",
+        "title": "Watched folders",
+        "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Watched Folders tersedia pada Mendeley Reference Manager desktop, bukan versi web. Fitur ini membantu memasukkan PDF dari folder lokal tanpa mengimpor setiap berkas secara manual. Buka ikon akun, pilih Preferences, masuk ke bagian Watched Folder dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan",
+        "chunk_id": "DOC09-0",
+        "similarity": 0.6445443630218506
+      },
+      {
+        "id": "DOC09",
+        "title": "Watched folders",
+        "url": "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "dan pilih Choose folder to watch. Setelah folder dipilih, tambahkan PDF ke folder tersebut. Berkas akan tersedia di pustaka setelah sinkronisasi berikutnya.",
+        "chunk_id": "DOC09-35",
+        "similarity": 0.3510934114456177
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung catatan. Perubahan pustaka disinkronkan otomatis ke cloud sehingga dapat diakses dari perangkat lain. Panel tindakan muncul ketika kotak centang referensi dipilih.",
+        "chunk_id": "DOC01-35",
+        "similarity": 0.19134309887886047
+      },
+      {
+        "id": "DOC06",
+        "title": "Bibliography",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/04-creating-a-bibliography.aa5fae5c.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "telah disitasi. Tampilan sitasi dan daftar pustaka mengikuti gaya yang dipilih. Ketika sitasi tambahan dimasukkan, daftar pustaka menyesuaikan susunan secara otomatis. Pada gaya bernomor, nomor juga disesuaikan apabila sitasi baru dimasukkan lebih awal dalam dokumen.",
+        "chunk_id": "DOC06-35",
+        "similarity": 0.1327972710132599
+      },
+      {
+        "id": "DOC01",
+        "title": "Library",
+        "url": "https://static.mendeley.com/md-stitch/releases/live/01-your-mendeley-library.2c90ff27.html",
+        "source_type": "Ringkasan panduan resmi",
+        "checked_date": "2026-12-16",
+        "text": "Pada Mendeley Reference Manager, All References membuka seluruh pustaka pribadi. Tabel pustaka menampilkan referensi dalam koleksi atau grup yang sedang dipilih. Untuk melihat metadata, pilih satu referensi dan periksa Info panel. Add new digunakan untuk memasukkan referensi baru. Library mengembalikan tampilan utama, sedangkan Notebook menampung",
+        "chunk_id": "DOC01-0",
+        "similarity": 0.1067376434803009
+      }
+    ],
+    "sources": [
+      "https://blog.mendeley.com/2024/02/16/streamline-your-workflow-watched-folders-are-now-in-mendeley-reference-manager/"
+    ]
+  }
+]

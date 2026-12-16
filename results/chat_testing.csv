@@ -1,0 +1,17 @@
+scenario,question,answer,sources,expected,status
+Faktual,Apa fungsi Mendeley Cite?,"Berdasarkan konteks, fungsi Mendeley Cite adalah untuk mencari dan memasukkan referensi, membuat daftar pustaka, serta mengganti gaya sitasi tanpa meninggalkan dokumen [DOC04].",['DOC04'],Fungsi Cite,Periksa manual
+Prosedural,Bagaimana membuat daftar pustaka?,"Berdasarkan konteks, berikut adalah langkah-less lengkap untuk membuat daftar pustaka di Mendeley Cite:
+
+1. Letakkan kursor pada posisi daftar pustaka.
+2. Buka menu **More** pada panel Cite.
+3. Pilih **Insert Bibliography**.
+
+[DOC06]","['DOC06', 'DOC06']",More dan Insert Bibliography,Periksa manual
+Ambigu,Bagaimana cara mengubahnya?,"Pertanyaan Anda ambigu karena kata ""mengubahnya"" tidak merujuk pada hal yang spesifik (apakah mengubah gaya sitasi, bahasa, atau hal lainnya). 
+
+Mohon klarifikasi, apa yang ingin Anda ubah?",[],Meminta klarifikasi,Periksa manual
+Di luar cakupan,Bagaimana cara memasak nasi?,"Maaf, informasi tersebut tidak tersedia di dalam konteks.",[],Menolak tanpa ID sumber,Periksa manual
+Multi-turn,Bagaimana membuat koleksi di Reference Manager?,"Maaf, informasi tentang cara membuat koleksi di Reference Manager tidak tersedia dalam konteks.",[],New Collection,Periksa manual
+Multi-turn,"Kalau koleksi itu dihapus, apakah referensinya ikut hilang?","Tidak, referensi tidak ikut hilang. Koleksi berfungsi sebagai label, sehingga referensi tetap ada di All References ketika koleksi dihapus [DOC03].
+
+[DOC03]","['DOC03', 'DOC03', 'DOC03']",Referensi tetap di All References,Periksa manual
